@@ -2,7 +2,7 @@
   "meta": {
     "character": "Astaroth",
     "animation": "ataque",
-    "sheet": "astaroth-ataque-sheet-transparente-arrumada-v5.png",
+    "sheet": "astaroth-ataque-sheet-transparente-arrumada-v5.webp",
     "sheetSizePx": {
       "w": 6080,
       "h": 620
@@ -706,11 +706,11 @@
       "sheets": {
         "attack": {
           "frameCount": 8,
-          "image": "astaroth-attack-sheet.jpg"
+          "image": "astaroth-attack-sheet.webp"
         },
         "walk": {
           "frameCount": 8,
-          "image": "astaroth-walk-sheet.jpg"
+          "image": "astaroth-walk-sheet.webp"
         }
       },
       "source": "Ars Goetia - Character Asset"

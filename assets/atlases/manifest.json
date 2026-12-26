@@ -1,0 +1,116 @@
+{
+  "version": 2,
+  "title": "ars'goetia: Reino das Sombras — A Biblioteca Infernal — Manifesto Completo de Atlas",
+  "atlases": {
+    "paimon": {
+      "image": "/assets/aistudio/09-paimon-walk-4direcoes_c8abb327.webp",
+      "json": "/assets/aistudio/09-paimon-walk-4direcoes_7d5ba727.json",
+      "chroma": "green",
+      "frames": 16
+    },
+    "stolas": {
+      "image": "/assets/aistudio/10-stolas-voando_b2c46b89.webp",
+      "json": "/assets/aistudio/10-stolas-voando_7b2ee1d4.json",
+      "chroma": "green",
+      "frames": 8
+    },
+    "enemies": {
+      "image": "/assets/aistudio/11-inimigos-biblioteca_5ca7247b.webp",
+      "json": "/assets/aistudio/11-inimigos-biblioteca_1d5f7e0a.json",
+      "chroma": "green",
+      "frames": 4,
+      "staticPosesOnly": true
+    },
+    "ghost": {
+      "image": "/assets/aistudio/12-bibliotecario-fantasma_7918bba6.webp",
+      "json": "/assets/atlases/12-bibliotecario-fantasma.json",
+      "chroma": "green",
+      "frames": 4
+    },
+    "objects": {
+      "image": "/assets/aistudio/13-objetos-coletaveis_b7fcd3d9.webp",
+      "json": "/assets/atlases/13-objetos-coletaveis.json",
+      "chroma": "green",
+      "frames": 9,
+      "staticPosesOnly": true
+    },
+    "portal": {
+      "image": "/assets/aistudio/15-portal-roxo-animado_8cbce84a.webp",
+      "json": "/assets/atlases/15-portal-roxo-animado.json",
+      "chroma": "green_glow",
+      "frames": 8
+    },
+    "candles": {
+      "image": "/assets/aistudio/16-velas-candelabros-animados_7be697d1.webp",
+      "json": "/assets/aistudio/16-velas-candelabros-animados_1da497bf.json",
+      "chroma": "green_glow",
+      "frames": 8
+    },
+    "flyingPages": {
+      "image": "/assets/aistudio/17-paginas-voando-animadas_4fa0e872.webp",
+      "json": "/assets/aistudio/17-paginas-voando-animadas_7216a198.json",
+      "chroma": "green_glow",
+      "frames": 8
+    },
+    "grimoire": {
+      "image": "/assets/aistudio/18-grimorio-aberto-animado_37e78410.webp",
+      "json": "/assets/atlases/18-grimorio-aberto-animado.json",
+      "chroma": "green_glow",
+      "frames": 8
+    },
+    "inkAbyss": {
+      "image": "/assets/aistudio/19-abismo-tinta-animado_9e3d55bc.webp",
+      "json": "/assets/aistudio/19-abismo-tinta-animado_cf36180a.json",
+      "chroma": "none_feathered_tile",
+      "tileable": true,
+      "insetFrac": 0.012,
+      "frames": 8
+    },
+    "sigils": {
+      "image": "/assets/aistudio/20-sigilos-brilhando-animados_3bd212ac.webp",
+      "json": "/assets/atlases/20-sigilos-brilhando-animados.json",
+      "chroma": "green_glow",
+      "frames": 8
+    },
+    "chandeliers": {
+      "image": "/assets/aistudio/21-lustres-balancando-animados_3e138013.webp",
+      "json": "/assets/aistudio/21-lustres-balancando-animados_af1e2341.json",
+      "chroma": "green_glow",
+      "insetFrac": 0.028,
+      "frames": 8
+    },
+    "fireplace": {
+      "image": "/assets/aistudio/22-lareira-animada_9c703b73.webp",
+      "json": "/assets/aistudio/22-lareira-animada_d752dd21.json",
+      "chroma": "green_glow",
+      "frames": 8
+    },
+    "bridgeBooks": {
+      "image": "/assets/aistudio/23-livros-ponte-animados_a5d7fb9d.webp",
+      "json": "/assets/aistudio/23-livros-ponte-animados_5d43a3e1.json",
+      "chroma": "green_glow",
+      "insetFrac": 0.03,
+      "frames": 8
+    },
+    "lightDust": {
+      "image": "/assets/aistudio/24-poeira-luz-animada_f4474433.webp",
+      "json": "/assets/aistudio/24-poeira-luz-animada_d2d67721.json",
+      "chroma": "light_ray_feathered",
+      "blend": "screen",
+      "insetFrac": 0.015,
+      "frames": 8
+    },
+    "astarothWalk": {
+      "image": "/assets/aistudio/astaroth-andar-sheet-transparente_79a7500e.webp",
+      "json": "/assets/aistudio/astaroth-andar-atlas_d2f035ef.json",
+      "chroma": "none",
+      "frames": 8
+    },
+    "astarothAttackV3": {
+      "image": "/assets/aistudio/astaroth-ataque-sheet-transparente-arrumada-v5_2dba82c3.webp",
+      "json": "/assets/aistudio/astaroth-ataque-atlas-arrumado-v5_9d61056a.json",
+      "chroma": "none",
+      "frames": 8
+    }
+  }
+}

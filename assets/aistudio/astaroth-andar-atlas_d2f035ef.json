@@ -2,7 +2,7 @@
   "meta": {
     "character": "Astaroth",
     "animation": "andar",
-    "sheet": "astaroth-andar-sheet-transparente.png",
+    "sheet": "astaroth-andar-sheet-transparente.webp",
     "sheetSizePx": {
       "w": 3680,
       "h": 650
@@ -487,7 +487,7 @@
         "x": 0.38,
         "y": 0.18
       },
-      "image": "astaroth-walk-sheet.jpg",
+      "image": "astaroth-walk-sheet.webp",
       "layout": {
         "columns": 8,
         "excludedRegions": {
