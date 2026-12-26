@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "notes": "Opcional: adicione arquivos PNG + JSON normalizados em /public/assets/ e mapeie aqui para substituir os sprites procedurais com recorte normalizado e chroma-key verde automatico.",
+  "overrides": {}
+}
